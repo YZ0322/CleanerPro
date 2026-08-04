@@ -1,0 +1,7 @@
+# Windows C盘清理软件 - 依赖清单
+# Python 3.10+  (开发环境 3.13.6)
+PyQt5>=5.15
+pywin32>=306
+send2trash>=1.8
+psutil>=5.9
+requests>=2.31

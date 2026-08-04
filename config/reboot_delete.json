@@ -1,0 +1,27 @@
+[
+  {
+    "path": "D:\\Huorong\\Sysdiag\\bin\\hipsdaemon.log: WinError -2144927711: D:\\\\Huorong\\\\Sysdiag\\\\bin\\\\hipsdaemon.log",
+    "scheduled_at": "2026-08-04 17:54:12",
+    "method": "MoveFileEx"
+  },
+  {
+    "path": "D:\\Huorong\\Sysdiag\\bin\\bugreport.exe.log: WinError -2144927711: D:\\\\Huorong\\\\Sysdiag\\\\bin\\\\bugreport.exe.log",
+    "scheduled_at": "2026-08-04 17:54:12",
+    "method": "MoveFileEx"
+  },
+  {
+    "path": "D:\\Huorong\\Sysdiag\\bin\\hrupdate.exe.log: WinError -2144927711: D:\\\\Huorong\\\\Sysdiag\\\\bin\\\\hrupdate.exe.log",
+    "scheduled_at": "2026-08-04 17:54:12",
+    "method": "MoveFileEx"
+  },
+  {
+    "path": "D:\\clean\\windows_cleaner\\logs\\cleaner_2026-08-04.log: WinError -2144927705 (占用中): D:\\\\clean\\\\windows_cleaner\\\\logs\\\\cleaner_2026-08-04.log",
+    "scheduled_at": "2026-08-04 17:54:12",
+    "method": "MoveFileEx"
+  },
+  {
+    "path": "D:\\DumpStack.log.tmp: WinError -2144927705 (占用中): D:\\\\DumpStack.log.tmp",
+    "scheduled_at": "2026-08-04 17:54:12",
+    "method": "MoveFileEx"
+  }
+]

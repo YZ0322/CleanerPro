@@ -1,0 +1,38 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+*.spec.bak
+
+# ===== PyInstaller 产物 =====
+windows_cleaner/dist/
+windows_cleaner/build/
+
+# ===== 运行时生成的数据(用户数据,不入库) =====
+backups/
+logs/
+config/settings.json
+config/*.local.json
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ===== 临时文件 =====
+_booterr*.txt
+_boottest*.txt
+_t.txt
+_build.log
+*.log
+
+# ===== 虚拟环境 =====
+.venv/
+venv/
+env/

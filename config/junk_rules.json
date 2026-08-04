@@ -1,0 +1,113 @@
+{
+  "comment": "垃圾项定义:扫描模块据此识别各类可清理文件。categories 下每个分类包含若干匹配规则。path_globs 为目录/路径片段匹配(大小写不敏感),exts 为扩展名匹配,name_globs 为文件名通配。",
+  "categories": {
+    "temp_files": {
+      "label": "临时文件",
+      "description": "用户与系统临时目录下的临时文件",
+      "path_globs": [
+        "\\temp\\",
+        "\\tmp\\",
+        "\\appdata\\local\\temp\\",
+        "\\windows\\temp\\",
+        "\\windows\\prefetch\\"
+      ],
+      "exts": [".tmp", ".temp"],
+      "name_globs": ["~*.tmp", "*.~tmp"]
+    },
+    "system_cache": {
+      "label": "系统缓存",
+      "description": "缩略图、预读取、DNS、字体、通知等系统缓存",
+      "path_globs": [
+        "\\local\\microsoft\\windows\\explorer\\thumbcache",
+        "\\local\\microsoft\\windows\\caches\\",
+        "\\local\\microsoft\\windows\\inetcache\\",
+        "\\local\\microsoft\\windows\\wer\\",
+        "\\local\\microsoft\\windows\\webcache\\"
+      ],
+      "exts": [".cache"],
+      "name_globs": ["thumbcache_*.db", "iconcache_*.db"]
+    },
+    "windows_update": {
+      "label": "Windows 更新残留",
+      "description": "Windows Update 下载缓存、旧更新备份",
+      "path_globs": [
+        "\\windows\\softwaredistribution\\datastore\\",
+        "\\windows\\winsxs\\temp\\"
+      ],
+      "exts": [],
+      "name_globs": []
+    },
+    "windows_update_cache": {
+      "label": "Windows 更新缓存",
+      "description": "SoftwareDistribution 下载缓存(可安全清理的更新安装包)",
+      "path_globs": [
+        "\\windows\\softwaredistribution\\download\\"
+      ],
+      "exts": [],
+      "name_globs": []
+    },
+    "browser_cache": {
+      "label": "浏览器缓存",
+      "description": "Edge/Chrome/Firefox 的缓存、历史与 Cookie 目录",
+      "path_globs": [
+        "\\microsoft\\edge\\user data\\default\\cache\\",
+        "\\microsoft\\edge\\user data\\default\\cached data\\",
+        "\\google\\chrome\\user data\\default\\cache\\",
+        "\\google\\chrome\\user data\\default\\media cache\\",
+        "\\mozilla\\firefox\\profiles\\"
+      ],
+      "exts": [],
+      "name_globs": []
+    },
+    "logs": {
+      "label": "日志文件",
+      "description": "应用与系统日志文件",
+      "path_globs": [],
+      "exts": [".log"],
+      "name_globs": ["*.etl", "*.evtx"]
+    },
+    "recycle_bin": {
+      "label": "回收站",
+      "description": "回收站内已删除文件(清空回收站释放空间)",
+      "path_globs": [
+        "\\$recycle.bin\\",
+        "\\recycler\\"
+      ],
+      "exts": [],
+      "name_globs": []
+    },
+    "thumb_cache": {
+      "label": "缩略图缓存",
+      "description": "资源管理器缩略图缓存数据库(thumbcache_*/iconcache_*.db)",
+      "path_globs": [
+        "\\local\\microsoft\\windows\\explorer\\"
+      ],
+      "exts": [],
+      "name_globs": ["thumbcache_*.db", "iconcache_*.db", "thumbcache*.db"]
+    },
+    "prefetch": {
+      "label": "预读取文件",
+      "description": "Windows Prefetch 预读取加速文件(.pf),可安全清理",
+      "path_globs": [
+        "\\windows\\prefetch\\"
+      ],
+      "exts": [".pf"],
+      "name_globs": ["*.pf"]
+    },
+    "app_crash_dumps": {
+      "label": "应用崩溃转储",
+      "description": "应用崩溃产生的 .dmp / .mdmp 转储文件",
+      "path_globs": [],
+      "exts": [".dmp", ".mdmp"],
+      "name_globs": ["*.dmp", "*.mdmp"]
+    },
+    "registry_junk": {
+      "label": "注册表垃圾",
+      "description": "无效卸载项/孤立注册表项(由注册表清理模块单独处理)",
+      "path_globs": [],
+      "exts": [],
+      "name_globs": [],
+      "note": "该分类由注册表清理模块扫描,不直接参与磁盘文件扫描"
+    }
+  }
+}
